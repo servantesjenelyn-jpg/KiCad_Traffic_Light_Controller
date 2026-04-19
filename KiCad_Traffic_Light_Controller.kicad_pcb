@@ -3104,6 +3104,17 @@
 			(uuid "d93ad36e-33e7-4592-899a-bc625f0fe4ea")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/my_lib/my_3D/slide_switch.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "F.Cu")
@@ -10072,6 +10083,17 @@
 			(uuid "8b1d2657-7f6f-4fd3-beec-7acdb538bd44")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/my_lib/my_3D/slide_switch.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
@@ -10756,6 +10778,17 @@
 			(uuid "bbb5df71-2d25-4baf-b660-eaa583d44cc6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/my_lib/my_3D/tact_switch.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
@@ -11234,6 +11267,17 @@
 			(uuid "e13d52c9-4925-4b7d-9c6a-c53df566d051")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/my_lib/my_3D/Terminal_Block_5mm.step"
+			(offset
+				(xyz 0 0.635 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "LED_THT:LED_D5.0mm"
 		(layer "F.Cu")
@@ -18597,13 +18641,13 @@
 		(uuid "6d2f5731-9703-45d6-a346-29af9542e559")
 	)
 	(zone
-		(net 5)
-		(net_name "/+5V")
+		(net 1)
+		(net_name "GND")
 		(layer "F.Cu")
-		(uuid "16ee2ceb-9c1c-4dfe-aac1-a089c9e9a767")
+		(uuid "03cda871-d38a-449d-b3af-7214385157af")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30003)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -18622,16 +18666,49 @@
 		)
 		(polygon
 			(pts
-				(xy 30.8905 64.418734) (xy 30.5095 64.418734) (xy 29.889317 65.808319) (xy 30.7 66.351) (xy 31.510683 65.808319)
+				(xy 35.046 68.3) (xy 35.554 68.3) (xy 36.495178 67.325) (xy 35.7 66.349) (xy 34.725 67.325)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 30.891183 64.422161) (xy 30.893594 64.425666) (xy 31.506663 65.799313) (xy 31.506906 65.808264)
-				(xy 31.502487 65.813804) (xy 30.706508 66.346643) (xy 30.697727 66.348397) (xy 30.693492 66.346643)
-				(xy 29.897512 65.813804) (xy 29.892543 65.806354) (xy 29.893336 65.799313) (xy 30.506406 64.425666)
-				(xy 30.512907 64.419507) (xy 30.51709 64.418734) (xy 30.88291 64.418734)
+				(xy 35.046 68.3) (xy 35.554 68.3) (xy 36.495178 67.325) (xy 35.7 66.349) (xy 34.725 67.325)
+			)
+		)
+	)
+	(zone
+		(net 5)
+		(net_name "/+5V")
+		(layer "F.Cu")
+		(uuid "26ead8d8-95b7-41b1-b16e-140e9495ee95")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 30.5095 68.281266) (xy 30.8905 68.281266) (xy 31.510683 66.891681) (xy 30.7 66.349) (xy 29.889317 66.891681)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 30.5095 68.281266) (xy 30.8905 68.281266) (xy 31.510683 66.891681) (xy 30.7 66.349) (xy 29.889317 66.891681)
 			)
 		)
 	)
@@ -18679,10 +18756,10 @@
 		(net 5)
 		(net_name "/+5V")
 		(layer "F.Cu")
-		(uuid "519009c1-733b-428c-b418-2beda7fbb8d9")
+		(uuid "457f94a8-8347-45f8-8fbf-912dfd453e57")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30002)
+		(priority 30003)
 		(attr
 			(teardrop
 				(type padvia)
@@ -18701,16 +18778,13 @@
 		)
 		(polygon
 			(pts
-				(xy 30.5095 68.281266) (xy 30.8905 68.281266) (xy 31.510683 66.891681) (xy 30.7 66.349) (xy 29.889317 66.891681)
+				(xy 30.8905 64.418734) (xy 30.5095 64.418734) (xy 29.889317 65.808319) (xy 30.7 66.351) (xy 31.510683 65.808319)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 30.706505 66.353355) (xy 31.11695 66.628111) (xy 31.502487 66.886195) (xy 31.507456 66.893645)
-				(xy 31.506663 66.900686) (xy 30.893594 68.274334) (xy 30.887093 68.280493) (xy 30.88291 68.281266)
-				(xy 30.51709 68.281266) (xy 30.508817 68.277839) (xy 30.506406 68.274334) (xy 29.893336 66.900686)
-				(xy 29.893093 66.891735) (xy 29.897512 66.886195) (xy 30.693493 66.353355) (xy 30.702273 66.351602)
+				(xy 30.8905 64.418734) (xy 30.5095 64.418734) (xy 29.889317 65.808319) (xy 30.7 66.351) (xy 31.510683 65.808319)
 			)
 		)
 	)
@@ -18718,7 +18792,7 @@
 		(net 1)
 		(net_name "GND")
 		(layer "F.Cu")
-		(uuid "bb6027a1-266b-40f5-afe2-18f0094d3c22")
+		(uuid "dc81e6a7-15f2-4c59-a498-bd06fa2bea19")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
 		(priority 30000)
@@ -18747,49 +18821,8 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 36.679783 65.947555) (xy 37.540534 67.777383) (xy 37.540955 67.786328) (xy 37.53822 67.790636)
-				(xy 37.19046 68.138396) (xy 37.182187 68.141823) (xy 37.177514 68.140849) (xy 35.315284 67.329549)
-				(xy 35.309068 67.323103) (xy 35.309109 67.31444) (xy 35.697472 66.353795) (xy 35.703747 66.347412)
-				(xy 36.664648 65.941755) (xy 36.6736 65.941696)
-			)
-		)
-	)
-	(zone
-		(net 1)
-		(net_name "GND")
-		(layer "F.Cu")
-		(uuid "d2f69e45-5577-4829-9870-82481aa2b3c6")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 35.046 68.3) (xy 35.554 68.3) (xy 36.495178 67.325) (xy 35.7 66.349) (xy 34.725 67.325)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 35.707385 66.358162) (xy 35.708187 66.359049) (xy 36.488621 67.316952) (xy 36.49119 67.32553)
-				(xy 36.487968 67.332468) (xy 35.55745 68.296426) (xy 35.549238 68.299998) (xy 35.549032 68.3) (xy 35.054466 68.3)
-				(xy 35.046193 68.296573) (xy 35.043353 68.291959) (xy 34.930602 67.949494) (xy 34.72725 67.331834)
-				(xy 34.727918 67.322906) (xy 34.730083 67.31991) (xy 35.690839 66.358169) (xy 35.69911 66.354739)
+				(xy 37.184823 68.144034) (xy 37.544034 67.784823) (xy 36.675 65.937386) (xy 35.699293 66.349293)
+				(xy 35.304841 67.325)
 			)
 		)
 	)
